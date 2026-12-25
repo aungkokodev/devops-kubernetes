@@ -15,4 +15,7 @@ spec:
       containers:
         - name: todo-app
           image: aungkokoepic/todo-app:v1
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
+          env:
+            - name: PORT
+              value: '8080'
